@@ -1,4 +1,5 @@
-/* BCDM, LLC site. No web fonts, scripts, cookies or third-party requests. */
+/* BCDM, LLC site. No web fonts, cookies or third-party requests. The one
+   script is on join/, where it hands an invitation to the app. */
 :root {
   --ground: #000000;
   --surface: #101315;

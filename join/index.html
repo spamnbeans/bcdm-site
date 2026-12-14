@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a UniPlanner household</title>
+<meta name="description" content="Opens a UniPlanner household invitation in the app.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">BCDM</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../uniplanner.html">UniPlanner</a>
+      <a href="../support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="prose">
+    <h1>Join a UniPlanner household</h1>
+    <div id="ready" hidden>
+      <p>You've been invited to share a household in UniPlanner. Tap the button to open the invitation in the app.</p>
+      <p><a class="button" id="open" href="#">Open in UniPlanner</a></p>
+      <p>Nothing happens when you tap it? UniPlanner isn't on this phone yet. Install it first, then come back to this page and tap the button again.</p>
+    </div>
+    <div id="missing">
+      <p>This page opens household invitations sent from UniPlanner. The link that brought you here is missing its invitation, so ask the person who invited you to send it again.</p>
+    </div>
+    <h2>What this page does with the invitation</h2>
+    <p>Nothing leaves your phone. The invitation is the part of the link after the "#", which a browser never sends to a website, so BCDM doesn't receive it and couldn't read the household if it did. This page only hands it to the app on your phone.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 BCDM, LLC. This site uses no cookies, analytics or trackers.</span>
+    <nav aria-label="Footer">
+      <a href="../index.html">Home</a>
+      <a href="../uniplanner.html">UniPlanner</a>
+      <a href="../privacy.html">Privacy policy</a>
+    </nav>
+  </div>
+</footer>
+<script>
+// The only script on this site. It reads the invitation from the end of the
+// link and puts it on the button. It sends nothing anywhere.
+(function () {
+  var match = /k=([A-Za-z0-9_-]{40,60})/.exec(location.hash);
+  if (!match) return;
+  document.getElementById("open").href = "uniplanner://join#k=" + match[1];
+  document.getElementById("ready").hidden = false;
+  document.getElementById("missing").hidden = true;
+})();
+</script>
+</body>
+</html>

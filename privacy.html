@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UniPlanner Privacy Policy</title>
-<meta name="description" content="How UniPlanner handles your information: it stays on your devices and in your own iCloud account. BCDM, LLC collects no data.">
+<meta name="description" content="How UniPlanner handles your information: it stays on your devices, and a shared household is stored encrypted with a key only that household holds. BCDM, LLC collects no data.">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
@@ -26,10 +26,10 @@
   <article class="prose">
     <p class="eyebrow">UniPlanner</p>
     <h1>Privacy policy</h1>
-    <p class="updated">Effective November 5, 2026</p>
+    <p class="updated">Effective December 14, 2026</p>
 
     <div class="callout">
-      <p><strong>The short version:</strong> BCDM, LLC does not collect, store, sell or share your personal information. Everything you put into UniPlanner stays on your devices and in your own iCloud account. We don't run servers, and the app contains no analytics, advertising or tracking code.</p>
+      <p><strong>The short version:</strong> BCDM, LLC does not collect, store, sell or share your personal information. Everything you put into UniPlanner stays on your devices. If you share a household, a copy is kept in Apple's iCloud, encrypted on your phone with a key that only the devices in your household hold, so neither Apple nor we can read it. We don't run servers, and the app contains no analytics, advertising or tracking code.</p>
     </div>
 
     <h2>Who we are</h2>
@@ -41,8 +41,8 @@
     <h2>Where your information lives</h2>
     <ul>
       <li><strong>On your device.</strong> Your data is stored in UniPlanner's private storage on your iPhone or iPad, protected by iOS encryption. Other apps cannot read it.</li>
-      <li><strong>In your iCloud account.</strong> If iCloud is turned on, UniPlanner syncs your data to your own iCloud account using Apple's CloudKit, so it appears on your other devices. Sensitive budget information is stored in encrypted fields. If you turn on Apple's Advanced Data Protection, that data is end-to-end encrypted. Apple's handling of iCloud data is covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
-      <li><strong>Shared with your household.</strong> If you create or join a household, the items you choose to share (such as the calendar, lists, meals, board posts and budget) are visible to the people in that household through iCloud sharing. Items you mark private are not shared. We never see shared data.</li>
+      <li><strong>In iCloud, only if you share a household.</strong> When you turn on sharing, UniPlanner keeps a copy of the household in the storage Apple provides to the app in iCloud (CloudKit), so the other phones in your household can fetch it. Before it leaves your phone it is encrypted with a key made on the phone that started sharing, and it is filed under a name made from that key. This doesn't use your personal iCloud storage. Your phone has to be signed in to iCloud so that Apple accepts what it saves; Apple's handling of iCloud is covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. If you never share a household, nothing is sent.</li>
+      <li><strong>Shared with your household.</strong> Everyone in a household sees the same calendar, lists, meals, board posts, budget and photos. The key reaches a new person only through the invitation you send them, as a link or a code to scan. Anyone who has an invitation can join, so send it only to the person it's for. The key is the part of the link after the "#", which browsers don't send to websites, so the invitation page on bcdm.dev never receives it. We never have the key and can't read a household.</li>
     </ul>
 
     <h2>How the app's features use your information</h2>
@@ -74,7 +74,8 @@
     <ul>
       <li>Delete any item in the app at any time.</li>
       <li>Leave a household from the app. You keep a copy of what you added.</li>
-      <li>Delete all UniPlanner data from iCloud in your device's iCloud settings, and delete the app to remove what's on your device.</li>
+      <li>The person who started sharing can stop it in the app, which removes the household's copy from iCloud and makes earlier invitations stop working. Everyone keeps what's on their own device.</li>
+      <li>Delete the app to remove what's on your device.</li>
     </ul>
 
     <h2>Changes to this policy</h2>
